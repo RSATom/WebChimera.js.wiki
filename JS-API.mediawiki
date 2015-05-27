@@ -1,5 +1,16 @@
 == VlcPlayer object ==
 
+''Read only attributes:''
+
+* <code>NothingSpecial</code>:
+* <code>Opening</code>:
+* <code>Buffering</code>:
+* <code>Playing</code>:
+* <code>Paused</code>:
+* <code>Stopped</code>:
+* <code>Ended</code>:
+* <code>Error</code>:
+
 ''Read only properties:''
 
 * <code>playing</code>:
