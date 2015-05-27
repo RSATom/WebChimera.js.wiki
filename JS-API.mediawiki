@@ -8,17 +8,17 @@
 
 ''Read/write properties:''
 
-* <code>position</code>
-* <code>time</code>
-* <code>volume</code>
+* <code>position</code>:
+* <code>time</code>:
+* <code>volume</code>:
 
 ''Methods:''
 
-* <code>play( mrl )</code>
-* <code>pause()</code>
-* <code>togglePause()</code>
-* <code>stop()</code>
-* <code>toggleMute()</code>
+* <code>play( mrl )</code>:
+* <code>pause()</code>:
+* <code>togglePause()</code>:
+* <code>stop()</code>:
+* <code>toggleMute()</code>:
 
 ''Events callbacks read/write properties:''
 
