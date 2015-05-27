@@ -42,7 +42,7 @@
 * <code>onPausableChanged( pausable )</code>: media pausable flag has changed.
 * <code>onLengthChanged( length )</code>:
 
-== VideoFrame object ==
+== Generic VideoFrame object ==
 
 ''Read only properties:''
 
