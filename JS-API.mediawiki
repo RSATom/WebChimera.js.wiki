@@ -1,0 +1,61 @@
+== VlcPlayer object ==
+
+''Read only properties:''
+
+* <code>playing</code>
+* <code>length</code>
+* <code>state</code>: returns current state.
+
+''Read/write properties:''
+
+* <code>position</code>
+* <code>time</code>
+* <code>volume</code>
+
+''Methods:''
+
+* <code>play( mrl )</code>
+* <code>pause()</code>
+* <code>togglePause()</code>
+* <code>stop()</code>
+* <code>toggleMute()</code>
+
+''Events callbacks read/write properties:''
+
+* <code>onFrameSetup( width, height, pixelFormat )</code>:
+* <code>onFrameReady( videoFrame )</code>:
+* <code>onFrameCleanup</code>:
+* <code>onMediaChanged</code>:
+* <code>onNothingSpecial</code>: vlc is in idle state doing nothing but waiting for a command to be issued.
+* <code>onOpening</code>: vlc is opening an media resource locator (MRL).
+* <code>onBuffering( percents )</code>: vlc is buffering.
+* <code>onPlaying</code>: vlc is playing a media.
+* <code>onPaused</code>: vlc is in paused state.
+* <code>onForward</code>: vlc is fastforwarding through the media (works only when an input supports forward playback).
+* <code>onBackward</code>: vlc is going backwards through the media (works only when an input supports backwards playback).
+* <code>onEncounteredError</code>: vlc has encountered an error and is unable to continue.
+* <code>onEndReached</code>: vlc has reached the end of current playlist.
+* <code>onStopped</code>:
+* <code>onTimeChanged( time )</code>: time has changed. <code>time</code> is in milliseconds.
+* <code>onPositionChanged( position )</code>: media position has changed.
+* <code>onSeekableChanged( seekable )</code>: media seekable flag has changed.
+* <code>onPausableChanged( pausable )</code>: media pausable flag has changed.
+* <code>onLengthChanged( length )</code>:
+
+== VideoFrame object ==
+
+''Read only properties:''
+
+* <code>width</code>:
+* <code>height</code>:
+* <code>pixelFormat</code>:
+
+== I420VideoFrame object ==
+
+''Read only properties:''
+
+* <code>width</code>:
+* <code>height</code>:
+* <code>pixelFormat</code>: = "I420"
+* <code>uOffset</code>:
+* <code>vOffset</code>:
