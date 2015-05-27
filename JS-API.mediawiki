@@ -1,4 +1,5 @@
 == VlcPlayer object ==
+<br/>
 
 ''Read only properties:''
 
