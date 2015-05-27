@@ -1,8 +1,5 @@
 == VlcPlayer object ==
-<br/>
-
 ''Read only properties:''
-
 * <code>playing</code>:
 * <code>length</code>:
 * <code>state</code>: returns current state.
