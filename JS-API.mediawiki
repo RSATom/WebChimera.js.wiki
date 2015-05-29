@@ -1,10 +1,10 @@
 == VlcPlayer object ==
 
-''Pixel format read only attributes:''
+''Pixel format possible values:''
 * <code>RV32</code>:
 * <code>I420</code>:
 
-''State read only attributes:''
+''State possible values:''
 * <code>NothingSpecial</code>:
 * <code>Opening</code>:
 * <code>Buffering</code>:
