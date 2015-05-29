@@ -57,13 +57,13 @@
 * <code>onPausableChanged( pausable )</code>: media pausable flag has changed.
 * <code>onLengthChanged( length )</code>:
 
-== Generic VideoFrame object ==
+== RV32VideoFrame object ==
 
 ''Read only properties:''
 
 * <code>width</code>:
 * <code>height</code>:
-* <code>pixelFormat</code>:
+* <code>pixelFormat</code>: = RV32
 
 == I420VideoFrame object ==
 
