@@ -26,10 +26,12 @@
 * <code>position</code>:
 * <code>time</code>:
 * <code>volume</code>:
+* <code>mute</code>:
 
 ''Methods:''
 
 * <code>play( mrl )</code>:
+* <code>play()</code>:
 * <code>pause()</code>:
 * <code>togglePause()</code>:
 * <code>stop()</code>:
