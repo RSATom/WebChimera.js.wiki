@@ -1,3 +1,31 @@
+== Initialization ==
+
+<code>
+    var wc = require("webchimera.js");
+    var vlcPlayer = wc.createPlayer();
+</code>
+
+or
+
+<code>
+    var wc = require("webchimera.js");
+    var vlcPlayer = wc.createPlayer(["-vvv"]);
+</code>
+
+or
+
+<code>
+    var wc = require("webchimera.js");
+    var vlcPlayer = new wc.VlcPlayer();
+</code>
+
+or
+
+<code>
+    var wc = require("webchimera.js");
+    var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
+</code>
+
 == VlcPlayer object ==
 
 ''Pixel format possible values:''
