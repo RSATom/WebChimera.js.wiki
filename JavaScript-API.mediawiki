@@ -20,6 +20,24 @@ var wc = require("webchimera.js");
 var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 </pre>
 
+== RV32VideoFrame object ==
+
+''Read only properties:''
+
+* <code>width</code>:
+* <code>height</code>:
+* <code>pixelFormat</code>: = RV32
+
+== I420VideoFrame object ==
+
+''Read only properties:''
+
+* <code>width</code>:
+* <code>height</code>:
+* <code>pixelFormat</code>: = I420
+* <code>uOffset</code>:
+* <code>vOffset</code>:
+
 == VlcPlayer object ==
 
 ''Pixel format possible values:''
@@ -118,21 +136,3 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>clear()</code>: empty the current playlist, all items will be deleted from the playlist.
 * <code>removeItem(i) -> bool</code>: remove the item from playlist whose identifier is i.
 * <code>advanceItem(i, count)</code>: change item position within playlist.
-
-== RV32VideoFrame object ==
-
-''Read only properties:''
-
-* <code>width</code>:
-* <code>height</code>:
-* <code>pixelFormat</code>: = RV32
-
-== I420VideoFrame object ==
-
-''Read only properties:''
-
-* <code>width</code>:
-* <code>height</code>:
-* <code>pixelFormat</code>: = I420
-* <code>uOffset</code>:
-* <code>vOffset</code>:
