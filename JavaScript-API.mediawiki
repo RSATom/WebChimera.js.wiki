@@ -86,7 +86,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 ''Subobjects:''
 * <code>.playlist</code>: Access playlist properties.
 
-== Playlist object ==
+== VlcPlaylist object ==
 
 ''Mode possible values:''
 
