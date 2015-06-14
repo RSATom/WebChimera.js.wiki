@@ -23,10 +23,12 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 == VlcPlayer object ==
 
 ''Pixel format possible values:''
+
 * <code>RV32</code>:
 * <code>I420</code>:
 
 ''State possible values:''
+
 * <code>NothingSpecial</code>:
 * <code>Opening</code>:
 * <code>Buffering</code>:
@@ -80,6 +82,42 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>onSeekableChanged( seekable )</code>: media seekable flag has changed.
 * <code>onPausableChanged( pausable )</code>: media pausable flag has changed.
 * <code>onLengthChanged( length )</code>:
+
+''Subobjects:''
+* <code>.playlist</code>: Access playlist properties.
+
+== Playlist object ==
+
+''Mode possible values:''
+
+* <code>Normal</code>: play till last item.
+* <code>Loop</code>: infinite repeat all items.
+* <code>Single</code>: play current playlist item and stop.
+
+''Read only properties:''
+
+* <code>itemCount</code>: number that returns the amount of items currently in the playlist.
+* <code>isPlaying</code>: a boolean that returns true if the current playlist item is playing and false when it is not playing.
+
+''Read/write properties:''
+
+* <code>currentItem</code>: returns current item index.
+* <code>mode</code>: playlist mode.
+
+''Methods:''
+
+* <code>add(mrl) -> int</code>: add a playlist item.
+* <code>addWithOptions(mrl, options) -> int</code>: add a playlist item with options.
+* <code>play()</code>: start playing the current playlist item.
+* <code>playItem(i) -> bool</code>: start playing the item whose identifier is i.
+* <code>pause()</code>:
+* <code>togglePause()</code>: toggle the pause state for the current playlist item.
+* <code>stop()</code>: stop playing the current playlist item.
+* <code>next()</code>: iterate to the next playlist item.
+* <code>prev()</code>: iterate to the previous playlist item.
+* <code>clear()</code>: empty the current playlist, all items will be deleted from the playlist.
+* <code>removeItem(i) -> bool</code>: remove the item from playlist whose identifier is i.
+* <code>advanceItem(i, count)</code>: change item position within playlist.
 
 == RV32VideoFrame object ==
 
