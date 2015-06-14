@@ -63,7 +63,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 
 ''Events callbacks read/write properties:''
 
-* <code>onFrameSetup( width, height, pixelFormat )</code>:
+* <code>onFrameSetup( width, height, pixelFormat, videoFrame )</code>:
 * <code>onFrameReady( videoFrame )</code>:
 * <code>onFrameCleanup</code>:
 * <code>onMediaChanged</code>:
