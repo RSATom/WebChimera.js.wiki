@@ -60,8 +60,9 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 
 * <code>playing</code>:
 * <code>length</code>:
-* <code>state</code>: returns current state.
+* <code>state</code>: returns current state;
 * <code>videoFrame</code>:
+* <code>events</code>: returns `EventEmitter` instance;
 
 ''Read/write properties:''
 
