@@ -138,3 +138,46 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>clear()</code>: empty the current playlist, all items will be deleted from the playlist.
 * <code>removeItem(i) -> bool</code>: remove the item from playlist whose identifier is i.
 * <code>advanceItem(i, count)</code>: change item position within playlist.
+
+''Subobjects:''
+
+* <code>items</code>: return the playlist items collection.
+
+== VlcPlaylistItems object ==
+
+''Read only properties:''
+
+* <code>count</code>: number of items currently in the playlist.
+* <code>items[i]</code>: return VlcMeda object for i-th item.
+
+''Methods:''
+
+* <code>clear()</code>: empty the current playlist, all items will be deleted from the playlist.
+* <code>remove(i)</code>: remove the item whose identifier is i from playlist.
+
+== VlcMedia object ==
+
+''Read only properties:''
+
+* <code>artist</code>: returns artist meta information field.
+* <code>genre</code>: returns genre meta information field.
+* <code>copyright</code>: returns copyright meta information field.
+* <code>album</code>: returns album meta information field.
+* <code>trackNumber</code>: returns trackNumber meta information field.
+* <code>description</code>: returns description meta information field.
+* <code>rating</code>: returns rating meta information field.
+* <code>date</code>: returns date meta information field.
+* <code>URL</code>: returns URL meta information field.
+* <code>language</code>: returns language meta information field.
+* <code>nowPlaying</code>: returns nowPlaying meta information field.
+* <code>publisher</code>: returns publisher meta information field.
+* <code>encodedBy</code>: returns encodedBy meta information field.
+* <code>artworkURL</code>: returns artworkURL meta information field.
+* <code>trackID</code>: returns trackID meta information field.
+* <code>mrl</code>:
+
+''Read/write properties:''
+
+* <code>title</code>: returns title meta information field.
+* <code>setting</code>: returns setting meta information field.
+* <code>disabled</code>: allow skip playlist item on <code>next()</code>/<code>prev()</code>.
