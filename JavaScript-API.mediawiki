@@ -212,7 +212,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>clear()</code>: empty the current playlist, all items will be deleted from the playlist.
 * <code>remove(i)</code>: remove the item whose identifier is i from playlist.
 
-== VlcMedia object ==
+== VlcMedia ==
 
 ''Read only properties:''
 
