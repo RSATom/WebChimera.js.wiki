@@ -104,7 +104,52 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>onLengthChanged( length )</code>:
 
 ''Subobjects:''
-* <code>.playlist</code>: Access playlist properties.
+* <code>audio</code>: Access audio properties.
+* <code>video</code>: Access video properties.
+* <code>subtitles</code>: Access subtitles properties.
+* <code>playlist</code>: Access playlist properties.
+
+== Audio object ==
+
+''Channel possible values:''
+* <code>Error</code>
+* <code>Stereo</code>
+* <code>ReverseStereo</code>
+* <code>Left</code>
+* <code>Right</code>
+* <code>Dolby</code>
+
+''Read only properties:''
+* <code>count</code>: returns the number of audio track available.
+* <code>[i]</code>: give the i-th audio track name. 0 corresponds to disable and 1 to the first audio track.
+
+''Read/write properties:''
+* <code>track</code>: a value between [1-65535] which indicates the audio track to play or that is playing. a value of 0 means the audio is/will be disabled.
+* <code>mute</code>: boolean value to mute and unmute the audio.
+* <code>volume</code>: a value between [0-200] which indicates a percentage of the volume.
+* <code>channel</code>: integer value between [1-5] that indicates which audio channel mode is used.
+* <code>delay</code>: integer value in milliseconds, can be positive or negative.
+
+''Methods:''
+
+* <code>toggleMute()</code>: boolean toggle that mutes and unmutes the audio based upon the previous state.
+
+== VlcVideo object ==
+
+''Read only properties:''
+* <code>count</code>
+
+''Read/write properties:''
+* <code>track</code>:
+
+''Subobjects:''
+* <code>deinterlace</code>:
+
+== VlcDeinterlace object ==
+''Methods:''
+
+* <code>enable( 'mode' )</code>: enable deinterlacing with 'mode'. You can enable it with 'blend', 'bob', 'discard', 'linear', 'mean', 'x', 'yadif' or 'yadif2x' mode. Enabling too soon deinterlacing may cause some problems. You have to wait that all variable are available before enabling it.
+* <code>disable()</code>: disable deinterlacing.
 
 == VlcPlaylist object ==
 
@@ -148,7 +193,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 ''Read only properties:''
 
 * <code>count</code>: number of items currently in the playlist.
-* <code>items[i]</code>: return VlcMeda object for i-th item.
+* <code>[i]</code>: return VlcMeda object for i-th item.
 
 ''Methods:''
 
