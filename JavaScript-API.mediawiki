@@ -146,10 +146,22 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>deinterlace</code>:
 
 == VlcDeinterlace object ==
-''Methods:''
 
+''Methods:''
 * <code>enable( 'mode' )</code>: enable deinterlacing with 'mode'. You can enable it with 'blend', 'bob', 'discard', 'linear', 'mean', 'x', 'yadif' or 'yadif2x' mode. Enabling too soon deinterlacing may cause some problems. You have to wait that all variable are available before enabling it.
 * <code>disable()</code>: disable deinterlacing.
+
+== Subtitle object ==
+
+''Read only properties:''
+
+* <code>.subtitle.count</code>: returns the number of subtitle available.
+* <code>[i]</code>: give the i-th subtitle name. 0 correspond to disable and 1 to the first subtitle.
+
+''Read/write properties:''
+
+* <code>track</code>: get and set the subtitle track to show on the video screen. The property takes an integer as input value [1..65535]. If subtitle track is set to 0, the subtitles will be disabled. If set to a value outside the current subtitle tracks range, then it will return -1.
+* <code>delay</code>: integer value in milliseconds, can be positive or negative. (''from v.0.2.4'')
 
 == VlcPlaylist object ==
 
