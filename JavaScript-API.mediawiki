@@ -109,7 +109,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>subtitles</code>: Access subtitles properties.
 * <code>playlist</code>: Access playlist properties.
 
-== Audio object ==
+== VlcAudio object ==
 
 ''Channel possible values:''
 * <code>Error</code>
