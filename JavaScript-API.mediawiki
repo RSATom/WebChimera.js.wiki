@@ -205,7 +205,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 ''Read only properties:''
 
 * <code>count</code>: number of items currently in the playlist.
-* <code>[i]</code>: return VlcMeda object for i-th item.
+* <code>[i]</code>: return VlcMedia object for i-th item.
 
 ''Methods:''
 
