@@ -104,12 +104,14 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>onLengthChanged( length )</code>:
 
 ''Subobjects:''
+
+* <code>input</code>: Access input properties.
 * <code>audio</code>: Access audio properties.
 * <code>video</code>: Access video properties.
 * <code>subtitles</code>: Access subtitles properties.
 * <code>playlist</code>: Access playlist properties.
 
-== Input object ==
+== VlcInput ==
 
 ''Read only properties:''
 
