@@ -18,7 +18,7 @@ If you are a user then please **[DONATE](http://www.webchimera.org/donate.php)**
 
 **For NW.js, Electron and all Chromium based platforms with Node.js support:**
 
-- [WebChimera.js Player](https://github.com/jaruba/wcjs-player/) - a full featured video player
+- [WebChimera.js Player](https://www.npmjs.com/package/wcjs-player) - a full featured video player
 - [WebChimera.js Angular Player](https://www.npmjs.com/package/wcjs-angular) - angular video player
 - [WebChimera.js Renderer](https://www.npmjs.com/package/wcjs-renderer) - uses ``WebChimera.js`` to render a video (by drawing the frames in webgl)
 - [WebChimera.js](https://www.npmjs.com/package/webchimera.js) - libvlc binding, the JS api allows you to control libvlc and get raw frames in UInt8Array
