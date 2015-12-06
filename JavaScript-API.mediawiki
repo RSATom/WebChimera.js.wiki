@@ -179,6 +179,10 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>track</code>: get and set the subtitle track to show on the video screen. The property takes an integer as input value [1..65535]. If subtitle track is set to 0, the subtitles will be disabled. If set to a value outside the current subtitle tracks range, then it will return -1.
 * <code>delay</code>: integer value in milliseconds, can be positive or negative.
 
+''Methods:''
+
+* <code>load( path )</code>: 
+
 == VlcPlaylist ==
 
 ''Mode possible values:''
