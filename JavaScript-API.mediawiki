@@ -20,6 +20,13 @@ var wc = require("webchimera.js");
 var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 </pre>
 
+== webchimera.js module ==
+
+''Read only properties:''
+
+* <code>vlcVersion</code>:
+* <code>vlcChangeset</code>:
+
 == RV32VideoFrame ==
 
 ''Read only properties:''
@@ -58,6 +65,8 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 
 ''Read only properties:''
 
+* <code>vlcVersion</code>:
+* <code>vlcChangeset</code>:
 * <code>playing</code>:
 * <code>length</code>:
 * <code>state</code>: returns current state;
