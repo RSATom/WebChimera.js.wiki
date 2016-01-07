@@ -172,6 +172,8 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>saturation</code>
 * <code>gamma</code>
 
+''note'': `contrast`/`brightness`/`hue`/`saturation`/`gamma` will work only with `--adjust-filter=true` startup option.
+
 ''Subobjects:''
 * <code>deinterlace</code>:
 
