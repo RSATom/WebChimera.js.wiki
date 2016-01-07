@@ -166,13 +166,14 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 
 ''Read/write properties:''
 * <code>track</code>
-* <code>contrast</code>
-* <code>brightness</code>
+* <code>contrast</code>: [0.0..2.0]
+* <code>brightness</code>: [0.0..2.0]
 * <code>hue</code>: [0..360]
-* <code>saturation</code>
-* <code>gamma</code>
+* <code>saturation</code>: [0.0..3.0]
+* <code>gamma</code>: [0.01..10.0]
 
-''note'': `contrast`/`brightness`/`hue`/`saturation`/`gamma` will work only with `--adjust-filter=true` startup option.
+''note'': <code>contrast</code>/<code>brightness</code>/<code>hue</code>/<code>saturation</code>/<code>gamma</code> will work only with <code>--adjust-filter=true</code> startup option.
+
 
 ''Subobjects:''
 * <code>deinterlace</code>:
