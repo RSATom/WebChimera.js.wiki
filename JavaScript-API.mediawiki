@@ -165,7 +165,12 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>count</code>
 
 ''Read/write properties:''
-* <code>track</code>:
+* <code>track</code>
+* <code>contrast</code>
+* <code>brightness</code>
+* <code>hue</code>: [0..360]
+* <code>saturation</code>
+* <code>gamma</code>
 
 ''Subobjects:''
 * <code>deinterlace</code>:
