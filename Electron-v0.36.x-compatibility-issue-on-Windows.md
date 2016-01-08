@@ -1,5 +1,5 @@
 ### Short version
-`libvlc` can't find plugins when `WebChimera.js` was used with Electron `v0.36.x`
+`libvlc` can't find plugins when `WebChimera.js` using with Electron `v0.36.x`
 
 *Possible workarounds:*
 
