@@ -89,6 +89,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>togglePause()</code>:
 * <code>stop()</code>:
 * <code>toggleMute()</code>:
+* <code>close()</code>:
 
 ''Events callbacks read/write properties:''
 
