@@ -1,1 +1,1 @@
-As workaround you should use fixed plugin from https://github.com/RSATom/vmem/releases. Just download archive, extract and replace `plugins\video_output\libvmem_plugin.dll` with fixed version.
+As workaround you should use fixed plugin from https://github.com/RSATom/vmem/releases. Just download archive, extract and replace `libvmem_plugin` in `plugins\video_output` with fixed version.
