@@ -1,1 +1,1 @@
-As workaround you should use slightly modified VLC tree. It's available to download as part of `WebChimera.js` prebuilt for Mac OS X on [releases page](https://github.com/RSATom/WebChimera.js/releases) as `WebChimera.js_*_VLC_v2.2.1_x64_osx.tar.gz`
+As workaround you should use slightly modified VLC tree. It's available to download as part of `WebChimera.js` prebuilt for Mac OS X on [releases page](https://github.com/RSATom/WebChimera.js/releases) as `WebChimera.js_*_VLC_*_x64_osx.tar.gz`
