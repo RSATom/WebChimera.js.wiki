@@ -1,0 +1,1 @@
+As temporary workaround you could try use fixed plugin from https://github.com/RSATom/vmem/releases. Just download archive, extract it and replace `libvmem_plugin` in `plugins\video_output` with fixed version.
