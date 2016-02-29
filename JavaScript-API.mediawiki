@@ -173,7 +173,10 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>saturation</code>: [0.0..3.0]
 * <code>gamma</code>: [0.01..10.0]
 
-''note'': <code>contrast</code>/<code>brightness</code>/<code>hue</code>/<code>saturation</code>/<code>gamma</code> will work only with <code>--adjust-filter=true</code> startup option.<br /><br />
+''note'': <code>contrast</code>/<code>brightness</code>/<code>hue</code>/<code>saturation</code>/<code>gamma</code> will work only with <code>--adjust-filter=true</code> startup option. If <code>--adjust-filter=true</code> doesn't work for your version of VLC, use <code>--video-filter=adjust</code><br /><br />
+
+More info here: https://wiki.videolan.org/VLC_command-line_help
+<br />
 
 ''Subobjects:''
 * <code>deinterlace</code>:
