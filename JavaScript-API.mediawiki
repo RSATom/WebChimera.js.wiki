@@ -272,9 +272,15 @@ More info here: https://wiki.videolan.org/VLC_command-line_help
 * <code>artworkURL</code>: returns artworkURL meta information field.
 * <code>trackID</code>: returns trackID meta information field.
 * <code>mrl</code>:
+* <code>parsed</code>:
+* <code>duration</code>: returns media duration. Media should be parsed.
 
 ''Read/write properties:''
 
 * <code>title</code>: returns title meta information field.
 * <code>setting</code>:
 * <code>disabled</code>: allow skip playlist item on <code>next()</code>/<code>prev()</code>.
+
+''Methods:''
+* <code>parse</code>:
+* <code>parseAsync</code>:
