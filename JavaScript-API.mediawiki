@@ -128,6 +128,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>length</code>: length of the input file in number of milliseconds. 0 is returned for 'live' streams or clips whose length cannot be determined by VLC. It returns -1 if no input is playing.
 * <code>fps</code>: frames per second returned as a float (typically 60.0, 50.0, 23.976, etc...).
 * <code>state</code>: returns current state.
+* <code>hasVout</code>: returns true if video present, false otherwise.
 
 ''Read/write properties:''
 
