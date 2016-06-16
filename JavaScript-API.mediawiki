@@ -132,7 +132,7 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 
 ''Read/write properties:''
 
-* <code>position</code>: normalized position in multimedia stream item given as a float value between [0.0 - 1.0].
+* <code>position</code>: normalized position in multimedia stream item given as a float value between [0.0..1.0].
 * <code>time</code>: the absolute position in time given in milliseconds, this property can be used to seek through the stream.
 * <code>rate</code>: input speed given as float (1.0 for normal speed, 0.5 for half speed, 2.0 for twice as fast, etc.).
 
