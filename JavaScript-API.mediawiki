@@ -1,24 +1,24 @@
 == Initialization ==
 
-<pre>
+```js
 var wc = require("webchimera.js");
 var vlcPlayer = wc.createPlayer();
-</pre>
+```
 or
-<pre>
+```js
 var wc = require("webchimera.js");
 var vlcPlayer = wc.createPlayer(["-vvv"]);
-</pre>
+```
 or
-<pre>
+```js
 var wc = require("webchimera.js");
 var vlcPlayer = new wc.VlcPlayer();
-</pre>
+```
 or
-<pre>
+```js
 var wc = require("webchimera.js");
 var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
-</pre>
+```
 
 == webchimera.js module ==
 
