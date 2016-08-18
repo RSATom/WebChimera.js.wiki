@@ -112,6 +112,8 @@ var vlcPlayer = new wc.VlcPlayer(["-vvv"]);
 * <code>onSeekableChanged( seekable )</code>: media seekable flag has changed.
 * <code>onPausableChanged( pausable )</code>: media pausable flag has changed.
 * <code>onLengthChanged( length )</code>:
+* <code>onLogMessage( level, message, format )</code>:
+
 
 ''Subobjects:''
 
