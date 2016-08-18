@@ -36,3 +36,6 @@ Also make sure to add the `wcjs-prebuilt` section to `package.json` before runni
 }
 
 ```
+
+---
+[Hein Haraldson](https://github.com/Haraldson)
