@@ -12,8 +12,6 @@ If you are a developer, then please contribute to our projects to help us grow a
 
 **Programming languages required:** JavaScript and/or C++
 
-If you are a user then please **[DONATE](http://www.webchimera.org/donate.php)** to help us fund the continued development and growth of WebChimera.
-
 ### WebChimera Projects
 
 **For NW.js, Electron and all Chromium based platforms with Node.js support:**
