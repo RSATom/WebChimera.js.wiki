@@ -33,7 +33,3 @@ As these are based on an NPAPI / ActiveX Plugin, it will only work on Firefox an
 
 - [WebChimera NPAPI Player](https://github.com/jaruba/WebChimeraPlayer) - full featured video player created in QML with it's own advanced JS API based on ``WebChimera NPAPI Plugin``
 - [WebChimera NPAPI Plugin](https://github.com/RSATom/WebChimera) - Web Browser NPAPI Plugin based on Vlc + Firebreath + Qt Quick 2/Qml
-
-### Support
-
-You can either [chat with us](https://gitter.im/RSATom/WebChimera), [post a question](http://ask.webchimera.org/), use the contact button on our [Official Website](http://www.webchimera.org/) to send us a private email or create an issue on any of our GitHub projects.
